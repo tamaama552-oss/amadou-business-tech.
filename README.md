@@ -1,1 +1,1 @@
-# amadou-business-tech.
+# amadou-business-tech
